@@ -1,0 +1,14 @@
+# Ablation: disable Dice loss
+enable_iou: true
+enable_focal: true
+enable_dice: false
+enable_boundary: true
+enable_deep_supervision: true
+
+lambda_iou: 1.0
+lambda_focal: 1.0
+lambda_dice: 1.0
+lambda_boundary: 0.5
+
+focal_alpha: 0.25
+focal_gamma: 2.0

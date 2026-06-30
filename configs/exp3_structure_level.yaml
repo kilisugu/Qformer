@@ -1,0 +1,18 @@
+# EXPERIMENT 3: Structure-Level Specialization
+# Includes Pixel-Level + Region-Level + Boundary
+enable_focal: true
+enable_iou: true
+enable_dice: true
+enable_boundary: true
+
+enable_deep_supervision: false
+
+# Loss weights
+lambda_focal: 1.0
+lambda_iou: 1.0
+lambda_dice: 1.0
+lambda_boundary: 0.5
+
+# Focal specific
+focal_alpha: 0.25
+focal_gamma: 2.0

@@ -1,0 +1,17 @@
+# EXPERIMENT 4: Full Model with Deep Supervision
+# Includes all final_model_v1 losses + Deep Supervision
+enable_focal: true
+enable_iou: false
+enable_dice: true
+enable_boundary: true
+enable_deep_supervision: false
+
+# Loss weights
+lambda_focal: 1.0
+lambda_iou: 1.0
+lambda_dice: 1.0
+lambda_boundary: 0.5
+
+# Focal specific
+focal_alpha: 0.25
+focal_gamma: 2.0

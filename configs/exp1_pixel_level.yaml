@@ -1,0 +1,15 @@
+# EXPERIMENT 1: Pixel-Level Control
+# Baseline model with only Focal Loss
+enable_focal: true
+
+enable_iou: false
+enable_dice: false
+enable_boundary: false
+enable_deep_supervision: false
+
+# Loss weights
+lambda_focal: 1.0
+
+# Focal specific
+focal_alpha: 0.25
+focal_gamma: 2.0
